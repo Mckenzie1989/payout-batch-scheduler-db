@@ -1,0 +1,6 @@
+# Runs every file in changes/ in name order, so start each new file with the next number.
+databaseChangeLog:
+  - includeAll:
+      path: changes/
+      relativeToChangelogFile: true
+      errorIfMissingOrEmpty: true
